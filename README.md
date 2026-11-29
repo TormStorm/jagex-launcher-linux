@@ -33,6 +33,22 @@ Run the Flatpak from the terminal:
 flatpak run com.adamcake.Bolt
 ```
 
+## [cook0001/Patchcraft-Launcher](https://github.com/cook0001/Patchcraft-Launcher)
+<img src="https://raw.githubusercontent.com/cook0001/Patchcraft-Launcher/main/resources/icons/64x64.png" width="20"> Unofficial native third-party launcher (free, proprietary)  
+<img src="https://github.com/user-attachments/assets/989790d0-1a47-489d-a666-a46c31148295" width="20"> The Official OSRS Client launches via Steam or a custom client path  
+<img src="https://github.com/user-attachments/assets/3021bbfd-2e59-41b1-9df7-d275f6e34c65" width="20"> RuneLite & HDOS run natively and are installable via PatchCraft Launcher  
+<img src="https://github.com/user-attachments/assets/d461c72e-1fd4-40f1-8f97-6054d9073fd3" width="20"> The RS3 Client runs natively and is installable via PatchCraft Launcher  
+
+Install the Flatpak:
+```
+flatpak install --user https://repo.patchcraft.dev/flatpak/patchcraft.flatpakref
+```
+Run the Flatpak from the terminal:
+```
+flatpak run dev.patchcraft.Launcher
+```
+Native packages (Ubuntu/Debian PPA & `.deb`, Fedora/openSUSE RPM, Arch Pacman, Snap, AppImage, and Steam Deck) are also available in the [project README](https://github.com/cook0001/Patchcraft-Launcher#installation).
+
 ## Steam Deck
 Switch to desktop mode and install one of the community projects. For new users i would recommend installing Bolt through the Discover app  
 Open the application menu, right click the application you installed and select add to Steam. This will add it to your library under `NON-STEAM`  
